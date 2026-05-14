@@ -1,0 +1,42 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certificate</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        Smart AI Learning Portal
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/courses/">Courses</a></li>
+        <li><a href="/profile/">Profile</a></li>
+    </ul>
+</nav>
+
+<div class="certificate-box">
+
+    <h1>🏆 Certificate of Completion</h1>
+
+    <h2>Congratulations Bharath</h2>
+
+    <p>
+        Successfully completed the
+        <strong>Python Course</strong>
+    </p>
+
+    <button onclick="window.print()">
+        Download Certificate
+    </button>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        Smart AI Learning Portal
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/profile/">Profile</a></li>
+        <li><a href="/courses/">Courses</a></li>
+        <li><a href="/login/">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+    <h1>Available AI Courses</h1>
+
+    <div class="dashboard-cards">
+
+        <div class="dash-card">
+            <h2>Python</h2>
+            <p>Learn Python from basics to advanced.</p>
+        </div>
+
+        <div class="dash-card">
+            <h2>Machine Learning</h2>
+            <p>Learn ML algorithms and models.</p>
+        </div>
+
+        <div class="dash-card">
+            <h2>Data Analytics</h2>
+            <p>Analyze and visualize data.</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

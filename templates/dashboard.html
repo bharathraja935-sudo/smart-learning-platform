@@ -1,0 +1,94 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        Smart AI Learning Portal
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/profile/">Profile</a></li>
+        <li><a href="/login/">Logout</a></li>
+        <li><a href="/courses/">Courses</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+
+    <h1>Welcome to Dashboard 🎉</h1>
+
+    <p>
+        You have successfully logged in to
+        Smart AI Learning Portal.
+    </p>
+
+    <div class="dashboard-cards">
+
+        <div class="dash-card">
+    <h2>Courses</h2>
+    <p>10+ AI Courses Available</p>
+
+    <a href="/courses/" class="btn">
+        View Courses
+    </a>
+</div>
+
+        <div class="dash-card">
+    <h2>Analytics</h2>
+    <p>Track Learning Progress</p>
+
+    <a href="/analytics/" class="btn">
+        View Analytics
+    </a>
+</div>
+
+        <div class="dash-card">
+            <h2>Certificates</h2>
+<p>Download Certificates</p>
+
+<a href="/certificate/" class="btn">
+    View Certificate
+</a>
+
+        </div>
+        <div class="dash-card">
+    <h2>Quiz</h2>
+    <p>Take AI & Python Quiz</p>
+
+    <a href="/quiz/" class="btn">
+        Start Quiz
+    </a>
+</div>
+<div class="dash-card">
+    <h2>AI Chatbot</h2>
+    <p>Ask AI doubts instantly</p>
+
+    <a href="/chatbot/" class="btn">
+        Open Chatbot
+    </a>
+</div>
+<div class="dash-card">
+    <h2>Contact</h2>
+    <p>Send message to support</p>
+
+    <a href="/contact/" class="btn">
+        Contact Us
+    </a>
+</div>
+</div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        Smart AI Learning Portal
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/courses/">Courses</a></li>
+        <li><a href="/profile/">Profile</a></li>
+        <li><a href="/logout/">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="quiz-container">
+
+    <h1>Quiz Page Working</h1>
+
+    <form>
+
+        <div class="question-box">
+            <h3>1. What is Python?</h3>
+
+            <label>
+                <input type="radio" name="q1">
+                Browser
+            </label>
+
+            <label>
+                <input type="radio" name="q1">
+                Programming Language
+            </label>
+
+            <label>
+                <input type="radio" name="q1">
+                Database
+            </label>
+        </div>
+
+        <div class="question-box">
+            <h3>2. Who developed Python?</h3>
+
+            <label>
+                <input type="radio" name="q2">
+                James Gosling
+            </label>
+
+            <label>
+                <input type="radio" name="q2">
+                Guido van Rossum
+            </label>
+
+            <label>
+                <input type="radio" name="q2">
+                Elon Musk
+            </label>
+        </div>
+
+        <button type="submit">
+            Submit Quiz
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
